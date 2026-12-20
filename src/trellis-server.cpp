@@ -46,8 +46,8 @@
 // Keeping the process resident avoids re-initializing the GPU backend on every request.
 #include "trellis_args.h"
 #include "trellis_run.h"
-#include "retopo_process.h"
 #include "httplib.h"
+#include "retopo_process.h"
 
 #include <atomic>
 #include <chrono>
